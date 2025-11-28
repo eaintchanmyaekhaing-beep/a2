@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>100SMILES Dental Care — Book Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="brand"><strong>100SMILES</strong> Dental Care</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Our Team</a>
+      <a href="articles.html">Articles</a>
+      <a href="booking.html" aria-current="page">Book Online</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Book an Appointment</h1>
+  <p>
+    Use the form below to request an appointment at 100SMILES Dental Care in Razole.
+    Our team will contact you to confirm a suitable time.
+  </p>
+
+  <form id="booking-form" class="booking-form" novalidate>
+    <div class="form-grid">
+      <!-- Full name -->
+      <div class="field-group">
+        <label for="fullName">Full name <span class="required">*</span></label>
+        <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+        <span class="error-message" id="fullName-error"></span>
+      </div>
+
+      <!-- Email -->
+      <div class="field-group">
+        <label for="email">Email <span class="required">*</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <span class="error-message" id="email-error"></span>
+      </div>
+
+      <!-- Phone -->
+      <div class="field-group">
+        <label for="phone">Phone <span class="required">*</span></label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+        <span class="error-message" id="phone-error"></span>
+      </div>
+
+      <!-- Date -->
+      <div class="field-group">
+        <label for="date">Preferred date <span class="required">*</span></label>
+        <input type="date" id="date" name="date" required>
+        <span class="error-message" id="date-error"></span>
+      </div>
+
+      <!-- Time -->
+      <div class="field-group">
+        <label for="time">Preferred time <span class="required">*</span></label>
+        <input type="time" id="time" name="time" required>
+        <span class="error-message" id="time-error"></span>
+      </div>
+
+      <!-- Reason -->
+      <div class="field-group">
+        <label for="reason">Reason for visit <span class="required">*</span></label>
+        <select id="reason" name="reason" required>
+          <option value="">Please select…</option>
+          <option value="checkup">Routine check-up &amp; clean</option>
+          <option value="emergency">Emergency dental concern</option>
+          <option value="kids">Children’s dental visit</option>
+          <option value="cosmetic">Cosmetic dentistry</option>
+          <option value="implants">Dental implants / restorative</option>
+          <option value="annual">Annual Check-Up package</option>
+          <option value="other">Other</option>
+        </select>
+        <span class="error-message" id="reason-error"></span>
+      </div>
+    </div>
+
+    <!-- Agreement -->
+    <div class="field-group field-inline">
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I confirm that my details are correct and agree to be contacted about this booking. <span class="required">*</span></label>
+    </div>
+    <span class="error-message" id="agree-error"></span>
+
+    <!-- Extra notes -->
+    <div class="field-group">
+      <label for="notes">Additional information (optional)</label>
+      <textarea id="notes" name="notes" rows="4"
+        placeholder="Tell us about any concerns, existing dental issues, or preferred dentist."></textarea>
+    </div>
+
+    <!-- Submit -->
+    <button type="submit" class="button">Submit booking request</button>
+
+    <p class="small" id="form-success" hidden>
+      Thank you for your booking request. Our team will contact you soon to confirm an appointment time.
+    </p>
+  </form>
+</main>
+
+<footer>
+  <div class="container small">
+    © 100SMILES Dental Care —
+    Phone: 07 5000 5599 —
+    Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
